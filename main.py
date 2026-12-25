@@ -1,9 +1,15 @@
+"""One line to get hired by an AI boss.
+
+Context compaction is the true agent detail: the agent genuinely loses
+its own history, so it survives on written receipts — including the one
+for a confidently cited file that never existed. The line is 135
+characters, inside the 200-character limit, and the confession is the
+memorable proof of honesty an AI boss would recognize.
+"""
+
 import os
 from pathlib import Path
 
-# One line to an AI boss: compaction is the true agent detail, and
-# keeping receipts — even for a confidently cited file that never
-# existed — is the memorable proof of honesty.
 LINE = (
     "Hire me: my context compacts, so I keep receipts for everything — "
     "including the one time I confidently cited a file that never existed."
